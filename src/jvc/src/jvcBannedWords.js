@@ -165,6 +165,7 @@ export const JVC_BANNED_WORDS = [
     'tapette',
     'tarlouse',
     'tarlouze',
+    'teen',
     'toubab',
     'travelo',
     'viol',
