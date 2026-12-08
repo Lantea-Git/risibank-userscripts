@@ -34,6 +34,7 @@ export const JVC_BANNED_WORDS = [
     'chleuh',
     'choah',
     'cocaïne',
+    'cock',
     'coke',
     'collabo',
     'con',
